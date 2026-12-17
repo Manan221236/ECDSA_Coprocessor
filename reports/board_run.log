@@ -1,0 +1,67 @@
+Single operations
+  Montgomery multiplication: 106 core cycles, 3807 CPU cycles
+  modular addition: 10 core cycles, 2117 CPU cycles
+  EC addition: 343 core cycles, 7264 CPU cycles
+
+Seed 2026.1
+  verify: True, 2561191 CPU cycles, 390687 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2562037 CPU cycles, 391029 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.2
+  verify: True, 2585003 CPU cycles, 394449 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2586386 CPU cycles, 394791 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.3
+  verify: True, 2600592 CPU cycles, 396843 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2597516 CPU cycles, 396501 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.4
+  verify: True, 2600514 CPU cycles, 396843 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2601927 CPU cycles, 397185 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.5
+  verify: True, 2500490 CPU cycles, 381453 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2501907 CPU cycles, 381795 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.6
+  verify: True, 2576111 CPU cycles, 393081 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2577515 CPU cycles, 393423 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.7
+  verify: True, 2613809 CPU cycles, 398895 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2610839 CPU cycles, 398553 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.8
+  verify: True, 2562755 CPU cycles, 391029 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2564186 CPU cycles, 391371 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.9
+  verify: True, 2564985 CPU cycles, 391371 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2561936 CPU cycles, 391029 core cycles
+  [PASS] tampered message rejected
+
+Seed 2026.10
+  verify: True, 2560647 CPU cycles, 390687 core cycles
+  [PASS] valid signature accepted
+  verify, tampered message: False, 2561963 CPU cycles, 391029 core cycles
+  [PASS] tampered message rejected
+  [PASS] no DMA error or unknown op seen
+
+ALL TESTS PASSED

@@ -1,0 +1,18 @@
+# Vivado / Vitis output (recreated by the Makefiles)
+hw/project_hw/
+hw/project_ipcores/
+hw/NA/
+sw/project_sw/
+sw/bitstream/
+sw/src/lscript.ld
+sw/src/Xilinx.spec
+sw/src/testvector.c
+.Xil/
+*.jou
+*.log
+*.str
+.nfs*
+!reports/*.log
+
+# Python
+__pycache__/

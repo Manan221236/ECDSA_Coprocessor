@@ -1,0 +1,208 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (lin64) Build 3865809 Sun May  7 15:04:56 MDT 2023
+| Date         : Wed Dec  2 15:51:09 2026
+| Design       : ecdsa_project_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.292ns  (required time - arrival time)
+  Source:                 ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[361]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.584ns  (logic 1.324ns (15.424%)  route 7.260ns (84.576%))
+  Logic Levels:           7  (LUT3=2 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.046ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.784ns = ( 12.784 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.945ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  ecdsa_project_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    ecdsa_project_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  ecdsa_project_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=25978, routed)       1.651     2.945    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/clk
+    SLICE_X45Y22         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y22         FDRE (Prop_fdre_C_Q)         0.456     3.401 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg[2]/Q
+                         net (fo=4, routed)           1.380     4.781    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg_n_0_[2]
+    SLICE_X60Y25         LUT3 (Prop_lut3_I2_O)        0.124     4.905 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_12/O
+                         net (fo=2, routed)           1.115     6.020    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_12_n_0
+    SLICE_X59Y28         LUT6 (Prop_lut6_I4_O)        0.124     6.144 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_8/O
+                         net (fo=2, routed)           0.454     6.598    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_8_n_0
+    SLICE_X61Y28         LUT4 (Prop_lut4_I2_O)        0.124     6.722 f  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_3/O
+                         net (fo=381, routed)         0.429     7.151    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_3_n_0
+    SLICE_X59Y28         LUT6 (Prop_lut6_I1_O)        0.124     7.275 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[0]_i_2/O
+                         net (fo=2, routed)           0.948     8.223    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[0]_i_2_n_0
+    SLICE_X68Y32         LUT4 (Prop_lut4_I3_O)        0.124     8.347 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg[376]_i_3/O
+                         net (fo=379, routed)         1.931    10.278    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg[376]_i_3_n_0
+    SLICE_X98Y61         LUT5 (Prop_lut5_I2_O)        0.124    10.402 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[361]_i_4/O
+                         net (fo=2, routed)           1.003    11.405    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[361]_i_4_n_0
+    SLICE_X98Y61         LUT3 (Prop_lut3_I2_O)        0.124    11.529 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[361]_i_1/O
+                         net (fo=1, routed)           0.000    11.529    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[361]_i_1_n_0
+    SLICE_X98Y61         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[361]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  ecdsa_project_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    ecdsa_project_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  ecdsa_project_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=25978, routed)       1.605    12.784    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/clk
+    SLICE_X98Y61         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[361]/C
+                         clock pessimism              0.115    12.899    
+                         clock uncertainty           -0.154    12.745    
+    SLICE_X98Y61         FDRE (Setup_fdre_C_D)        0.077    12.822    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[361]
+  -------------------------------------------------------------------
+                         required time                         12.822    
+                         arrival time                         -11.529    
+  -------------------------------------------------------------------
+                         slack                                  1.292    
+
+Slack (MET) :             1.305ns  (required time - arrival time)
+  Source:                 ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[338]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.464ns  (logic 1.417ns (16.741%)  route 7.047ns (83.259%))
+  Logic Levels:           6  (LUT3=2 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.106ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.783ns = ( 12.783 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.004ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  ecdsa_project_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    ecdsa_project_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  ecdsa_project_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=25978, routed)       1.710     3.004    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/clk
+    SLICE_X55Y26         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X55Y26         FDRE (Prop_fdre_C_Q)         0.456     3.460 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[1]/Q
+                         net (fo=5, routed)           1.128     4.588    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[1]
+    SLICE_X53Y29         LUT6 (Prop_lut6_I3_O)        0.124     4.712 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[376]_i_6__0/O
+                         net (fo=381, routed)         1.150     5.862    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[376]_i_6__0_n_0
+    SLICE_X54Y30         LUT6 (Prop_lut6_I1_O)        0.124     5.986 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[376]_i_8__0/O
+                         net (fo=2, routed)           0.464     6.451    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[376]_i_8__0_n_0
+    SLICE_X56Y30         LUT4 (Prop_lut4_I2_O)        0.124     6.575 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[376]_i_3__0/O
+                         net (fo=381, routed)         2.548     9.123    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[376]_i_3__0_n_0
+    SLICE_X102Y61        LUT5 (Prop_lut5_I2_O)        0.124     9.247 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[338]_i_7__0/O
+                         net (fo=2, routed)           0.567     9.814    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[338]_i_7__0_n_0
+    SLICE_X102Y61        LUT3 (Prop_lut3_I2_O)        0.117     9.931 f  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[338]_i_2__0/O
+                         net (fo=2, routed)           1.189    11.120    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[338]_i_2__0_n_0
+    SLICE_X93Y60         LUT3 (Prop_lut3_I0_O)        0.348    11.468 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[338]_i_1__0/O
+                         net (fo=1, routed)           0.000    11.468    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg[338]_i_1__0_n_0
+    SLICE_X93Y60         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[338]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  ecdsa_project_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    ecdsa_project_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  ecdsa_project_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=25978, routed)       1.604    12.783    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/clk
+    SLICE_X93Y60         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[338]/C
+                         clock pessimism              0.115    12.898    
+                         clock uncertainty           -0.154    12.744    
+    SLICE_X93Y60         FDRE (Setup_fdre_C_D)        0.029    12.773    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m1/k_reg_reg[338]
+  -------------------------------------------------------------------
+                         required time                         12.773    
+                         arrival time                         -11.468    
+  -------------------------------------------------------------------
+                         slack                                  1.305    
+
+Slack (MET) :             1.349ns  (required time - arrival time)
+  Source:                 ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[338]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.562ns  (logic 1.324ns (15.464%)  route 7.238ns (84.536%))
+  Logic Levels:           7  (LUT3=2 LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        0.034ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.864ns = ( 12.864 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.945ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  ecdsa_project_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    ecdsa_project_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  ecdsa_project_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=25978, routed)       1.651     2.945    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/clk
+    SLICE_X45Y22         FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X45Y22         FDRE (Prop_fdre_C_Q)         0.456     3.401 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg[2]/Q
+                         net (fo=4, routed)           1.380     4.781    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg_reg_n_0_[2]
+    SLICE_X60Y25         LUT3 (Prop_lut3_I2_O)        0.124     4.905 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_12/O
+                         net (fo=2, routed)           1.115     6.020    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_12_n_0
+    SLICE_X59Y28         LUT6 (Prop_lut6_I4_O)        0.124     6.144 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_8/O
+                         net (fo=2, routed)           0.454     6.598    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_8_n_0
+    SLICE_X61Y28         LUT4 (Prop_lut4_I2_O)        0.124     6.722 f  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_3/O
+                         net (fo=381, routed)         0.429     7.151    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[376]_i_3_n_0
+    SLICE_X59Y28         LUT6 (Prop_lut6_I1_O)        0.124     7.275 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[0]_i_2/O
+                         net (fo=2, routed)           0.948     8.223    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[0]_i_2_n_0
+    SLICE_X68Y32         LUT4 (Prop_lut4_I3_O)        0.124     8.347 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg[376]_i_3/O
+                         net (fo=379, routed)         2.126    10.473    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/s_reg[376]_i_3_n_0
+    SLICE_X111Y50        LUT5 (Prop_lut5_I2_O)        0.124    10.597 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[338]_i_4/O
+                         net (fo=2, routed)           0.786    11.383    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[338]_i_4_n_0
+    SLICE_X111Y57        LUT3 (Prop_lut3_I2_O)        0.124    11.507 r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[338]_i_1/O
+                         net (fo=1, routed)           0.000    11.507    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg[338]_i_1_n_0
+    SLICE_X111Y57        FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[338]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  ecdsa_project_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    ecdsa_project_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  ecdsa_project_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=25978, routed)       1.685    12.864    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/clk
+    SLICE_X111Y57        FDRE                                         r  ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[338]/C
+                         clock pessimism              0.115    12.979    
+                         clock uncertainty           -0.154    12.825    
+    SLICE_X111Y57        FDRE (Setup_fdre_C_D)        0.031    12.856    ecdsa_project_i/ecdsa_0/inst/u_core/u_add/u_m0/k_reg_reg[338]
+  -------------------------------------------------------------------
+                         required time                         12.856    
+                         arrival time                         -11.507    
+  -------------------------------------------------------------------
+                         slack                                  1.349    
+
+
+
+
